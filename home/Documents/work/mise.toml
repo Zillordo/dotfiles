@@ -1,11 +1,17 @@
 [tools]
-node = "22.18"
+azure-cli = { version = "latest", uvx_args = "--prerelease=allow" }
+azure-functions-core-tools = "latest"
+bun = "latest"
+node = "latest"
 "npm:@mariozechner/pi-coding-agent" = "latest"
+"npm:@pilatos/bitbucket-cli" = "latest"
+"npm:@usebruno/cli" = "latest"
 "npm:eslint" = "latest"
 "npm:nx" = "latest"
-television = "latest"
-uv = "latest"
+oxfmt = "latest"
+pnpm = "latest"
 
 [tasks]
-dev = "cd ./fidoo-fx-fe && npx nx run bw-react-app:serve"
-storybook = "cd ./fidoo-fx-fe && npx nx run storybook-host:storybook"
+dev = "cd ./fidoo-fx-fe && nx run bw-react-app:serve"
+storybook = "cd ./fidoo-fx-fe && nx run storybook-host:storybook"
+publish-fe = "az pipelines show --id 93"

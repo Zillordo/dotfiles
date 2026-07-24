@@ -1,0 +1,298 @@
+{
+  "version": 3,
+  "workspaces": [
+    {
+      "id": "w3",
+      "custom_name": "secondary-fx",
+      "identity_cwd": "/home/allan/Documents/work/dashborad-balance",
+      "public_pane_numbers": {
+        "2": 2,
+        "3": 19,
+        "1": 1
+      },
+      "next_public_pane_number": 29,
+      "public_tab_numbers": [
+        1,
+        2,
+        19
+      ],
+      "next_public_tab_number": 29,
+      "tabs": [
+        {
+          "custom_name": "code",
+          "layout": {
+            "Pane": 1
+          },
+          "panes": {
+            "1": {
+              "cwd": "/home/allan/Documents/work/dashborad-balance"
+            }
+          },
+          "zoomed": false,
+          "focused": 1,
+          "root_pane": 1
+        },
+        {
+          "custom_name": "dev-server",
+          "layout": {
+            "Pane": 2
+          },
+          "panes": {
+            "2": {
+              "cwd": "/home/allan/Documents/work/dashborad-balance"
+            }
+          },
+          "zoomed": false,
+          "focused": 2,
+          "root_pane": 2
+        },
+        {
+          "custom_name": "agent",
+          "layout": {
+            "Pane": 3
+          },
+          "panes": {
+            "3": {
+              "cwd": "/home/allan/Documents/work/dashborad-balance",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "80b705f3-293b-4073-871e-2b9c0f33036c"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 3,
+          "root_pane": 3
+        }
+      ],
+      "active_tab": 2
+    },
+    {
+      "id": "w4",
+      "custom_name": "main-fx",
+      "identity_cwd": "/home/allan/Documents/work/fidoo-fx-fe",
+      "public_pane_numbers": {
+        "6": 6,
+        "4": 1,
+        "5": 5
+      },
+      "next_public_pane_number": 12,
+      "public_tab_numbers": [
+        1,
+        5,
+        6
+      ],
+      "next_public_tab_number": 9,
+      "tabs": [
+        {
+          "custom_name": "code",
+          "layout": {
+            "Pane": 4
+          },
+          "panes": {
+            "4": {
+              "cwd": "/home/allan/Documents/work/fidoo-fx-fe"
+            }
+          },
+          "zoomed": false,
+          "focused": 4,
+          "root_pane": 4
+        },
+        {
+          "custom_name": "dev-server",
+          "layout": {
+            "Pane": 5
+          },
+          "panes": {
+            "5": {
+              "cwd": "/home/allan/Documents/work/fidoo-fx-fe"
+            }
+          },
+          "zoomed": false,
+          "focused": 5,
+          "root_pane": 5
+        },
+        {
+          "custom_name": "agent",
+          "layout": {
+            "Pane": 6
+          },
+          "panes": {
+            "6": {
+              "cwd": "/home/allan/Documents/work/fidoo-fx-fe",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "193330f6-58b0-450f-a285-f15e13871277"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 6,
+          "root_pane": 6
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "w9",
+      "custom_name": "configs",
+      "identity_cwd": "/home/allan/.pi",
+      "public_pane_numbers": {
+        "18": 9,
+        "8": 2,
+        "7": 1,
+        "17": 8,
+        "9": 6
+      },
+      "next_public_pane_number": 10,
+      "public_tab_numbers": [
+        1,
+        2,
+        6,
+        8,
+        9
+      ],
+      "next_public_tab_number": 10,
+      "tabs": [
+        {
+          "custom_name": "config",
+          "layout": {
+            "Pane": 7
+          },
+          "panes": {
+            "7": {
+              "cwd": "/home/allan/.pi"
+            }
+          },
+          "zoomed": false,
+          "focused": 7,
+          "root_pane": 7
+        },
+        {
+          "custom_name": "herdr",
+          "layout": {
+            "Pane": 8
+          },
+          "panes": {
+            "8": {
+              "cwd": "/home/allan/.config/herdr"
+            }
+          },
+          "zoomed": false,
+          "focused": 8,
+          "root_pane": 8
+        },
+        {
+          "custom_name": "television",
+          "layout": {
+            "Pane": 9
+          },
+          "panes": {
+            "9": {
+              "cwd": "/home/allan/.config/television"
+            }
+          },
+          "zoomed": false,
+          "focused": 9,
+          "root_pane": 9
+        },
+        {
+          "custom_name": "chezmoi",
+          "layout": {
+            "Pane": 17
+          },
+          "panes": {
+            "17": {
+              "cwd": "/home/allan/.config"
+            }
+          },
+          "zoomed": false,
+          "focused": 17,
+          "root_pane": 17
+        },
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 18
+          },
+          "panes": {
+            "18": {
+              "cwd": "/home/allan/.local/share/chezmoi",
+              "agent_session": {
+                "source": "herdr:pi",
+                "agent": "pi",
+                "kind": "path",
+                "value": "/home/allan/.pi/agent/sessions/--home-allan-.local-share-chezmoi--/2026-07-24T08-47-15-069Z_019f934e-ae7d-71aa-b8b2-2d728fe27e4b.jsonl"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 18,
+          "root_pane": 18
+        }
+      ],
+      "active_tab": 3
+    },
+    {
+      "id": "wC",
+      "custom_name": "notes",
+      "identity_cwd": "/home/allan/Documents/notes",
+      "public_pane_numbers": {
+        "11": 3,
+        "10": 1
+      },
+      "next_public_pane_number": 6,
+      "public_tab_numbers": [
+        1,
+        3
+      ],
+      "next_public_tab_number": 6,
+      "tabs": [
+        {
+          "custom_name": "notes",
+          "layout": {
+            "Pane": 10
+          },
+          "panes": {
+            "10": {
+              "cwd": "/home/allan/Documents/notes"
+            }
+          },
+          "zoomed": false,
+          "focused": 10,
+          "root_pane": 10
+        },
+        {
+          "custom_name": "agent",
+          "layout": {
+            "Pane": 11
+          },
+          "panes": {
+            "11": {
+              "cwd": "/home/allan/Documents/notes",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "2c975e2a-2e48-42ef-b4c0-774afecc51b1"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 11,
+          "root_pane": 11
+        }
+      ],
+      "active_tab": 0
+    }
+  ],
+  "active": 2,
+  "selected": 2,
+  "sidebar_width": 26,
+  "sidebar_section_split": 0.5,
+  "collapsed_space_keys": []
+}

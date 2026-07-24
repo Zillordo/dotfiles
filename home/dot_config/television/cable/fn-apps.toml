@@ -1,0 +1,18 @@
+[metadata]
+name = "fn-apps"
+description = "Select and run an Azure Function app locally"
+
+[source]
+command = "bash ~/.config/television/scripts/list-fn-apps.sh"
+
+[preview]
+command = "bash ~/.config/television/scripts/preview-fn-app.sh '{}'"
+
+[keybindings]
+enter = "actions:run"
+
+[actions.run]
+description = "Run the selected function app"
+command = "~/.config/television/scripts/run-fn-app.sh '{}'"
+shell = "bash"
+mode = "execute"

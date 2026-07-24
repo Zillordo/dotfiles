@@ -37,6 +37,10 @@ provider = "calc"
 prefix = "@"
 provider = "websearch"
 
+[[builtins.websearch.entries]]
+name = "DuckDuckGo"
+url = "https://duckduckgo.com/?q=%TERM%"
+
 [[providers.prefixes]]
 prefix = "$"
 provider = "clipboard"

@@ -1,0 +1,32 @@
+onboarding = false
+[theme]
+name = "kanagawa"
+auto_switch = false
+
+[ui.toast]
+delivery = "system"
+
+[ui]
+show_agent_labels_on_pane_borders = true
+prompt_new_tab_name = false
+
+agent_panel_sort = "priority"
+
+[terminal]
+default_shell = "nu"
+
+[experimental]
+pane_history = true
+
+[keys]
+switch_workspace = "prefix+alt+1..9"
+previous_workspace = "prefix+alt+p"
+next_workspace = "prefix+alt+n"
+rename_workspace = "prefix+alt+r"
+new_workspace = "prefix+alt+c"
+
+last_pane = "prefix+tab"
+
+focus_agent = "prefix+ctrl+1..9"
+
+rename_tab = "prefix+r"

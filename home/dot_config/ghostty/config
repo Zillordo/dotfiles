@@ -52,19 +52,19 @@ command = /usr/bin/nu
 
 theme = Kanagawa Dragon
 
-keybind = ctrl+b>h=goto_split:left
-keybind = ctrl+b>j=goto_split:down
-keybind = ctrl+b>k=goto_split:up
-keybind = ctrl+b>l=goto_split:right
+keybind = ctrl+shift+b>h=goto_split:left
+keybind = ctrl+shift+b>j=goto_split:down
+keybind = ctrl+shift+b>k=goto_split:up
+keybind = ctrl+shift+b>l=goto_split:right
 
-keybind = ctrl+b>f=toggle_split_zoom
+keybind = ctrl+shift+b>f=toggle_split_zoom
 
-keybind = ctrl+b>d=new_split:down
-keybind = ctrl+b>r=new_split:right
+keybind = ctrl+shift+b>d=new_split:down
+keybind = ctrl+shift+b>r=new_split:right
 
-keybind = ctrl+b>w=close_window
+keybind = ctrl+shift+b>w=close_window
 
-keybind = ctrl+b>t=new_tab
+keybind = ctrl+shift+b>t=new_tab
 
 gtk-custom-css = ./custom_css.css
 

@@ -1,9 +1,11 @@
 {
   "extras": [
+    "lazyvim.plugins.extras.ai.claudecode",
     "lazyvim.plugins.extras.coding.yanky",
     "lazyvim.plugins.extras.editor.neo-tree",
-    "lazyvim.plugins.extras.formatting.biome",
     "lazyvim.plugins.extras.lang.nushell",
+    "lazyvim.plugins.extras.lang.typescript.biome",
+    "lazyvim.plugins.extras.lang.typescript.oxc",
     "lazyvim.plugins.extras.util.dot",
     "lazyvim.plugins.extras.util.octo"
   ],
