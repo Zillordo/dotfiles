@@ -35,7 +35,7 @@ $env.SYSTEMD_PAGER = "bat --paging=always -l log"
 
 
 source ~/.local/share/atuin/init.nu
-source ~/.config/omarchy/current/theme/nushell.theme.nu
+# source ~/.config/omarchy/current/theme/nushell.theme.nu
 source ./aliases.nu
 source ~/.zoxide.nu
 source ./starship.nu

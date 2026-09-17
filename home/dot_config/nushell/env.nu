@@ -22,4 +22,5 @@ zoxide init nushell --cmd cd | save -f ~/.zoxide.nu
 # Add ~/.local/bin to PATH
 $env.PATH = ($env.PATH | split row (char esep) | prepend ($env.HOME | path join .local bin))
 
-mkdir ~/.cache/mise ; (^env -i (which 'mise' | first | get 'path') activate nu) | save --force ~/.cache/mise/init.nu
+mkdir ~/.cache/mise
+(^env -i $"PATH=($env.PATH | str join (char esep))" $"HOME=($env.HOME)" (which 'mise' | first | get 'path') activate nu) | save --force ~/.cache/mise/init.nu
