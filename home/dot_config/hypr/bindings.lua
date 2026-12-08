@@ -66,3 +66,7 @@ o.bind("SUPER + SHIFT + T", "Toggle Todoist", "omarchy-shell shell toggle io.git
 -- Notification center
 hl.unbind("SUPER + SHIFT + N") -- was: Run neovim
 o.bind("SUPER + SHIFT + N", "Toggle Notification Center", "omarchy-shell jankeesvw.notification-center toggle")
+
+-- Open herdr-app (SUPER+SHIFT+RETURN was Omarchy's default Browser binding)
+hl.unbind("SUPER + SHIFT + RETURN")
+o.bind("SUPER + SHIFT + RETURN", "Herdr app", "herdr-app")

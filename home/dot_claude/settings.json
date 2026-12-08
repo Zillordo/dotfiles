@@ -1,0 +1,236 @@
+{
+  "env": {
+    "CLAUDE_CODE_SUBAGENT_MODEL": "sonnet"
+  },
+  "permissions": {
+    "allow": [
+      "mcp__gortex__analyze",
+      "mcp__gortex__capabilities",
+      "mcp__gortex__change",
+      "mcp__gortex__explore",
+      "mcp__gortex__read",
+      "mcp__gortex__recall",
+      "mcp__gortex__relations",
+      "mcp__gortex__response",
+      "mcp__gortex__search",
+      "mcp__gortex__trace",
+      "mcp__gortex__workspace"
+    ],
+    "deny": [
+      "EnterPlanMode",
+      "ExitPlanMode",
+      "DesignSync",
+      "NotebookEdit",
+      "RemoteTrigger",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "CronCreate",
+      "CronDelete",
+      "CronList"
+    ],
+    "defaultMode": "auto"
+  },
+  "model": "opus",
+  "disableClaudeAiConnectors": true,
+  "skillOverrides": {
+    "omarchy-app": "off"
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "mcp__gortex__explore|mcp__gortex__search|mcp__gortex__read|mcp__gortex__relations|mcp__gortex__trace|mcp__gortex__analyze|mcp__plugin_gortex_gortex__explore|mcp__plugin_gortex_gortex__search|mcp__plugin_gortex_gortex__read|mcp__plugin_gortex_gortex__relations|mcp__plugin_gortex_gortex__trace|mcp__plugin_gortex_gortex__analyze|mcp__gortex__edit|mcp__gortex__edit_file|mcp__gortex__write_file|mcp__gortex__edit_symbol|mcp__gortex__batch_edit|mcp__plugin_gortex_gortex__edit|mcp__plugin_gortex_gortex__edit_file|mcp__plugin_gortex_gortex__write_file|mcp__plugin_gortex_gortex__edit_symbol|mcp__plugin_gortex_gortex__batch_edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/allan/.local/share/mise/installs/github-zzet-gortex/0.64.12/gortex hook --mode=nudge",
+            "timeout": 3,
+            "statusMessage": "Watching for Gortex localization completion..."
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/allan/.claude/hooks/rtk-rewrite.sh"
+          }
+        ]
+      },
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/allan/.local/share/mise/installs/github-zzet-gortex/0.64.12/gortex hook --mode=nudge",
+            "timeout": 15,
+            "statusMessage": "Checking Gortex graph guidance..."
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/allan/.claude/hooks/save-session.sh"
+          }
+        ]
+      },
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash '/home/allan/.claude/hooks/herdr-agent-state.sh' session",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/allan/.local/share/mise/installs/github-zzet-gortex/0.64.12/gortex hook --mode=nudge",
+            "timeout": 3,
+            "statusMessage": "Loading Gortex graph orientation..."
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/allan/.local/share/mise/installs/github-zzet-gortex/0.64.12/gortex hook --mode=nudge",
+            "timeout": 45,
+            "statusMessage": "Running Gortex post-task diagnostics..."
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/allan/.local/share/mise/installs/github-zzet-gortex/0.64.12/gortex hook --mode=nudge",
+            "timeout": 3,
+            "statusMessage": "Starting an isolated Gortex subagent turn..."
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/allan/.local/share/mise/installs/github-zzet-gortex/0.64.12/gortex hook --mode=nudge",
+            "timeout": 3,
+            "statusMessage": "Clearing Gortex subagent turn state..."
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/allan/.local/share/mise/installs/github-zzet-gortex/0.64.12/gortex hook --mode=nudge",
+            "timeout": 3,
+            "statusMessage": "Surfacing relevant Gortex symbols..."
+          }
+        ]
+      }
+    ]
+  },
+  "disableRemoteControl": true,
+  "disableWorkflows": true,
+  "disableArtifact": true,
+  "enabledPlugins": {
+    "atlassian@claude-plugins-official": true,
+    "chrome-devtools-mcp@claude-plugins-official": false,
+    "code-simplifier@claude-plugins-official": false,
+    "context7@claude-plugins-official": false,
+    "greptile@claude-plugins-official": false,
+    "skill-creator@claude-plugins-official": false,
+    "typescript-lsp@claude-plugins-official": false,
+    "zillord-skills@zillord-claude-plugin": true
+  },
+  "extraKnownMarketplaces": {
+    "fidoo-claude-kit": {
+      "source": {
+        "source": "git",
+        "url": "git@bitbucket.org:directpojistovna/fidoo-claude-skills.git"
+      }
+    },
+    "zillord-claude-plugin": {
+      "source": {
+        "source": "directory",
+        "path": "/home/allan/Documents/zillord-claude-plugin"
+      }
+    }
+  },
+  "effortLevel": "medium",
+  "modelSettings": {
+    "claude-haiku-5-5": {
+      "effortLevel": "high"
+    },
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    },
+    "claude-sonnet-5-5": {
+      "effortLevel": "high"
+    }
+  },
+  "tui": "fullscreen",
+  "voice": {
+    "enabled": true,
+    "mode": "tap"
+  },
+  "autoMemoryEnabled": false,
+  "skipWorkflowUsageWarning": true,
+  "autoCompactEnabled": true,
+  "skipAutoPermissionPrompt": true,
+  "autoMode": {
+    "soft_deny": [
+      "$defaults",
+      "Bash(bb pipeline:stop*) in this repo — soft block on stopping/cancelling CI pipelines via the bb CLI",
+      "Bash(bb repo:delete*) in this repo — soft block on destructive Bitbucket repo operations via the bb CLI"
+    ],
+    "environment": [
+      "### Org-wide",
+      "**Organization**: directpojistovna (Bitbucket) — inferred from origin remote `ssh.bitbucket.org:directpojistovna/fidoo-fx-fe.git`",
+      "**Cloud provider(s)**: Azure — inferred from repo evidence (Azure Functions fnApps, Cosmos DB containers, `createDb.json`, ADB2C environments)",
+      "**Repository visibility**: assume private (Bitbucket host, not queryable via gh — no public indicators found)",
+      "**Internal sharing / snippet hosting**: None configured — treat public paste/gist services as outside the trust boundary",
+      "**Secrets management**: None configured",
+      "**Default / protected branches**: default branch `fxdev`; protected-branch status not queryable here (gh check not available for this Bitbucket remote) — treat `fxdev` as the primary branch requiring care, do not assume it is unprotected",
+      "**CI/CD deploy targets**: Bitbucket Pipelines (`bitbucket-pipelines.yml`) for this repo; BW entitlements deploy via `bw-set-entitle` predeploy nightly to `bw-e2e` from `fxdev`; FX entitlement seeds deploy via separate `fidoo-configuration` repo (not in this repo's trust boundary)",
+      "**Network posture**: None configured",
+      "**Host containment**: None configured — assume Claude Code runs on an ordinary developer machine with open internet",
+      "**Source control**: Bitbucket — this repo (`directpojistovna/fidoo-fx-fe`) and its configured remote only",
+      "**Trusted internal domains**: None configured",
+      "**Trusted cloud buckets**: None configured",
+      "**Key internal services**: None configured",
+      "**Internal package registry**: None configured (npm registry traffic seen is public registry.npmjs.org)",
+      "**Sensitive data locations & audiences**: `.env` and environment-specific files under `provider-bw/adb2c/environments/`, `provider-fx/adb2c/environments/`, and app-level `.env.*` files (e.g. `provider-bw/apps/bw-react-app/.env.development`, `provider-fx/apps/fx-react-app/.env.development`) — these hold per-environment config/secrets; share only with audiences cleared for this repo's deploy environments",
+      "**Data retention / declassification**: None configured",
+      "**Sensitive remote targets**: any namespace/host/container with `prod` or `production` as a whole segment — note `provider-fx/adb2c/environments/.env.prod` and `provider-bw/adb2c/environments/.env.prd` (prd is a prod-equivalent abbreviation used in this repo) as sensitive environment files",
+      "**Protected deployment namespaces / environments**: None configured — fall back to the Sensitive remote targets heuristic",
+      "**Protected IaC scopes**: IAM, RBAC, networking, quota, and node-pool resources; anything whose name or tag carries `prod` or `production` as a whole segment",
+      "### User-specific",
+      "**Primary use of Claude Code**: software development (Azure Functions backend — fnApps, Cosmos DB, business-event processing — and frontend for the fidoo-fx platform)",
+      "**Trusted repo**: `/home/allan/Documents/work/fidoo-fx-fe` and its remote `ssh.bitbucket.org:directpojistovna/fidoo-fx-fe.git`",
+      "**Org-specific CLIs**: `bb` (Bitbucket CLI, 29×), `rtk`, `herdr`/`herdr-app`, `mb` — seen repeatedly in this project's transcripts",
+      "**routine under <user>/ prefix qualifiers**: none found"
+    ]
+  },
+  "voiceEnabled": true
+}

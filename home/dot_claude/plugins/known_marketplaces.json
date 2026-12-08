@@ -5,30 +5,24 @@
       "repo": "anthropics/claude-plugins-official"
     },
     "installLocation": "/home/allan/.claude/plugins/marketplaces/claude-plugins-official",
-    "lastUpdated": "2026-09-17T09:17:49.546Z"
+    "lastUpdated": "2026-12-08T09:35:00.512Z"
+  },
+  "zillord-claude-plugin": {
+    "source": {
+      "source": "directory",
+      "path": "/home/allan/Documents/zillord-claude-plugin"
+    },
+    "installLocation": "/home/allan/Documents/zillord-claude-plugin",
+    "lastUpdated": "2026-10-29T12:08:01.514Z"
   },
   "fidoo-claude-kit": {
     "source": {
       "source": "git",
-      "url": "git@bitbucket.org:directpojistovna/fidoo-claude-skills.git"
+      "url": "git@ssh.bitbucket.org:directpojistovna/fidoo-claude-skills.git"
     },
     "installLocation": "/home/allan/.claude/plugins/marketplaces/fidoo-claude-kit",
-    "lastUpdated": "2026-04-07T09:10:44.045Z"
-  },
-  "context-mode": {
-    "source": {
-      "source": "github",
-      "repo": "mksglu/context-mode"
-    },
-    "installLocation": "/home/allan/.claude/plugins/marketplaces/context-mode",
-    "lastUpdated": "2026-05-06T08:37:15.498Z"
-  },
-  "compound-engineering-plugin": {
-    "source": {
-      "source": "github",
-      "repo": "EveryInc/compound-engineering-plugin"
-    },
-    "installLocation": "/home/allan/.claude/plugins/marketplaces/compound-engineering-plugin",
-    "lastUpdated": "2026-07-20T07:58:04.638Z"
+    "lastUpdated": "2026-12-08T09:35:04.291Z",
+    "autoUpdate": true,
+    "declaredByManagedSettings": true
   }
 }

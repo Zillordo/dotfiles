@@ -1,31 +1,39 @@
 packages:
   aur:
   - aylurs-gtk-shell-git
-  - bruno
+  - bruno-bin
+  - bruno-bin-debug
   - codecrafters-bin
+  - hyprmoncfg
   - libastal-4-git
   - libastal-git
   - libastal-io-git
+  - pi-coding-agent-git
   - sesh-bin
   - sesh-bin-debug
   - tmux-plugin-manager
   - ttf-material-symbols-variable-git
-  - zen-browser-bin
   explicit:
   - aether
   - age
   - alacritty
+  - alsa-utils
   - amd-ucode
+  - asdcontrol
   - atuin
+  - avahi
   - aylurs-gtk-shell-git
   - base
   - base-devel
   - bash-completion
   - bat
-  - bluetui
+  - bluez
+  - bluez-tools
+  - bluez-utils
   - bolt
   - brightnessctl
-  - bruno
+  - bruno-bin
+  - bruno-bin-debug
   - btop
   - btrfs-progs
   - chezmoi
@@ -33,135 +41,163 @@ packages:
   - clang
   - claude-code
   - codecrafters-bin
+  - crun
   - cups
-  - cups-browsed
   - cups-filters
-  - cups-pdf
-  - dbeaver
+  - cups-pk-helper
   - ddcutil
+  - disktree-bin
   - docker
   - docker-buildx
   - docker-compose
-  - dotnet-runtime-9.0
+  - dosfstools
+  - dotnet-runtime
   - duf
   - efibootmgr
   - egl-wayland
-  - elephant
-  - elephant-bluetooth
-  - elephant-calc
-  - elephant-clipboard
-  - elephant-desktopapplications
-  - elephant-files
-  - elephant-menus
-  - elephant-providerlist
-  - elephant-runner
-  - elephant-symbols
-  - elephant-todo
-  - elephant-unicode
-  - elephant-websearch
-  - evince
   - exfatprogs
   - expac
   - eza
+  - fakeroot
+  - fantasi
   - fastfetch
   - fcitx5
+  - fcitx5-chewing
+  - fcitx5-chinese-addons
   - fcitx5-gtk
+  - fcitx5-hangul
+  - fcitx5-mozc
   - fcitx5-qt
   - fd
   - ffmpegthumbnailer
+  - flowtunes
+  - folio
+  - fontconfig
   - fzf
+  - ghostscript
   - ghostty
   - git
   - github-cli
+  - gnome-disk-utility
   - gnome-keyring
   - gnome-themes-extra
   - gpu-screen-recorder
+  - grim
   - grub-btrfs
   - gst-plugin-pipewire
   - gum
   - gvfs-mtp
   - gvfs-nfs
   - gvfs-smb
-  - hypridle
+  - helium-browser-bin
+  - herdr
+  - herdr-app
   - hyprland
   - hyprland-guiutils
   - hyprland-preview-share-picker
-  - hyprlock
+  - hyprmoncfg
   - hyprpicker
   - hyprshot
   - hyprsunset
   - imagemagick
-  - impala
-  - imv
   - inetutils
+  - inotify-tools
   - inxi
-  - iwd
   - jq
   - kernel-modules-hook
-  - kvantum-qt5
+  - kmscon
   - lazydocker
   - lazygit
   - less
   - lib32-nvidia-utils
   - libpulse
   - libqalculate
+  - libreoffice-fresh
+  - libsecret
   - libva-nvidia-driver
+  - libvips
+  - libyaml
   - linux
   - linux-firmware
   - linux-headers
+  - linux-omarchy
+  - linux-omarchy-headers
   - llvm
+  - localsend
+  - lua51
   - luarocks
-  - mako
   - man-db
   - mariadb-libs
-  - mise
+  - mise-bin
+  - monologue
   - mpv
-  - nautilus
-  - nautilus-python
   - neovim
+  - networkmanager
   - nodejs
   - noto-fonts
+  - noto-fonts-cjk
   - noto-fonts-emoji
   - nss-mdns
   - nushell
   - nvidia-open-dkms
   - nvidia-utils
   - obsidian
+  - omacut
+  - omarchy
+  - omarchy-hyprland-titlebars
   - omarchy-keyring
+  - omarchy-local-ai
   - omarchy-nvim
-  - omarchy-walker
-  - opencode
+  - omarchy-power-profiles-daemon
+  - omarchy-screensaver
+  - omarchy-settings
+  - omarchy-themes-loops
+  - omasnap
+  - omaview
+  - openai-codex
+  - owe
+  - owe-lockfeed
+  - pacman-contrib
   - pamixer
+  - papers
+  - pi-coding-agent-git
+  - pinta
   - pipewire
   - pipewire-alsa
   - pipewire-jack
   - pipewire-pulse
-  - playerctl
+  - playwright-cli
   - plocate
   - plymouth
-  - polkit-gnome
+  - podman
   - postgresql-libs
-  - power-profiles-daemon
+  - python-gobject
   - python-poetry-core
-  - python-terminaltexteffects
   - qalculate-qt
+  - qemu-user-static-binfmt
+  - qrencode
   - qt5-wayland
+  - qt6-imageformats
   - qt6-wayland
+  - qtengine
+  - quickshell
   - ripgrep
   - ruby
-  - satty
   - sddm
   - sesh-bin
+  - sesh-bin-debug
+  - signed
   - slurp
   - snap-pac
   - snapper
+  - socat
   - spotify
   - starship
-  - sushi
-  - swaybg
-  - swayosd
   - system-config-printer
+  - tailscale
   - television
+  - tesseract
+  - tesseract-data-eng
   - tldr
   - tmux
   - tmux-plugin-manager
@@ -170,29 +206,37 @@ packages:
   - tree-sitter-cli
   - ttf-cascadia-mono-nerd
   - ttf-ia-writer
-  - ttf-jetbrains-mono-nerd
+  - ttf-jetbrains-mono-nerd-basic
   - ttf-material-symbols-variable-git
+  - ttfx
   - tzupdate
+  - udiskie
   - ufw
   - ufw-docker
   - unzip
   - usage
+  - uv
   - uwsm
+  - vi
   - walker
-  - waybar
   - wget
   - whois
-  - wiremix
+  - wireless-regdb
   - wireplumber
   - wl-clip-persist
   - wl-clipboard
   - woff2-font-awesome
+  - wtype
   - xdg-desktop-portal-gtk
   - xdg-desktop-portal-hyprland
   - xdg-terminal-exec
+  - xdg-user-dirs
   - xmlstarlet
-  - yaru-icon-theme
+  - xorg-xrandr
+  - xorg-xsetroot
   - yay
+  - yt-dlp
+  - zbar
   - zen-browser-bin
   - zoxide
   - zram-generator

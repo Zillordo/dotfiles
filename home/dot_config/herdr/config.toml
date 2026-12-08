@@ -31,3 +31,6 @@ last_pane = "prefix+tab"
 focus_agent = "prefix+ctrl+1..9"
 
 rename_tab = "prefix+r"
+
+[update]
+version_check = false

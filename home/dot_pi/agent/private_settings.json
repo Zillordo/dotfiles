@@ -1,4 +1,6 @@
 {
+  "collapseChangelog": true,
+  "quietStartup": true,
   "lastChangelogVersion": "0.85.1",
   "defaultProvider": "openrouter",
   "defaultModel": "z-ai/glm-5.3-flash",
@@ -25,7 +27,6 @@
     "stashHistory": "ctrl+shift+h",
     "cutEditor": "ctrl+shift+x"
   },
-  "quietStartup": true,
   "enableInstallTelemetry": false,
   "treeFilterMode": "all",
   "doubleEscapeAction": "tree",
